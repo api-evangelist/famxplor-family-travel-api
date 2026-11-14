@@ -8,6 +8,12 @@ artifacts:
   authentication/famxplor-family-travel-api-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   conformance/famxplor-family-travel-api-conformance.yml:
     method: derived
     evidence: declared in the artifact
@@ -16,6 +22,9 @@ artifacts:
     evidence: declared in the artifact
   data-model/famxplor-family-travel-api-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/famxplor-family-travel-api-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/famxplor-family-travel-api-problem-types.yml:
     method: derived
@@ -32,7 +41,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -98,6 +107,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/famxplor-family-travel-api-lifecycle.yml:
     method: unknown
     evidence: no authorship recorded
@@ -140,6 +152,9 @@ artifacts:
   plans/famxplor-family-travel-api-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/famxplor-family-travel-api-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/famxplor-family-travel-api-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -163,6 +178,9 @@ artifacts:
     evidence: declared in the artifact
   sla/famxplor-family-travel-api-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/famxplor-family-travel-api-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/famxplor-family-travel-api-apis.yml:
     method: unknown
